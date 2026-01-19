@@ -1,0 +1,6 @@
+path: ../imagenes
+train: train
+val: train
+
+nc: 1
+names: ['bicycle']

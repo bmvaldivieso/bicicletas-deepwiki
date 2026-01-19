@@ -1,0 +1,9 @@
+# Entorno virtual
+venv/
+.env/
+__pycache__/
+*.pyc
+.vscode/
+*.pt
+ 
+runs/
